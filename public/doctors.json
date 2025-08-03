@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Anjali Mehra",
+    "specialization": "Cardiologist",
+    "image": "https://randomuser.me/api/portraits/women/44.jpg",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Dr. Rohit Deshmukh",
+    "specialization": "Dermatologist",
+    "image": "https://randomuser.me/api/portraits/men/32.jpg",
+    "available": false
+  },
+  {
+    "id": 3,
+    "name": "Dr. Sanya Khurana",
+    "specialization": "Pediatrician",
+    "image": "https://randomuser.me/api/portraits/women/50.jpg",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Dr. Vivek Nair",
+    "specialization": "Neurologist",
+    "image": "https://randomuser.me/api/portraits/men/58.jpg",
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Dr. Meera Shah",
+    "specialization": "Gynecologist",
+    "image": "https://randomuser.me/api/portraits/women/68.jpg",
+    "available": false
+  },
+  {
+    "id": 6,
+    "name": "Dr. Akshay Patil",
+    "specialization": "Orthopedic Surgeon",
+    "image": "https://randomuser.me/api/portraits/men/72.jpg",
+    "available": true
+  },
+  {
+    "id": 7,
+    "name": "Dr. Radhika Iyer",
+    "specialization": "ENT Specialist",
+    "image": "https://randomuser.me/api/portraits/women/62.jpg",
+    "available": false
+  },
+  {
+    "id": 8,
+    "name": "Dr. Nikhil Rao",
+    "specialization": "Ophthalmologist",
+    "image": "https://randomuser.me/api/portraits/men/41.jpg",
+    "available": true
+  },
+  {
+    "id": 9,
+    "name": "Dr. Priya Sinha",
+    "specialization": "Psychiatrist",
+    "image": "https://randomuser.me/api/portraits/women/25.jpg",
+    "available": true
+  },
+  {
+    "id": 10,
+    "name": "Dr. Arjun Malhotra",
+    "specialization": "General Physician",
+    "image": "https://randomuser.me/api/portraits/men/10.jpg",
+    "available": true
+  }
+]

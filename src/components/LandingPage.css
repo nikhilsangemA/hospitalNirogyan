@@ -1,0 +1,157 @@
+.card-container{
+    padding: 0px;
+    margin: 0px;
+}
+
+.health-main-heading{
+    font-family: "roboto";
+    font-size:25px;
+    text-align: center;
+}
+  .mainContainer{
+    background-image: url("https://res.cloudinary.com/dhitdrvaj/image/upload/v1749628302/ian-dooley-DuBNA1QMpPA-unsplash_iysvmc.jpg");
+    background-size:cover;
+    height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+    
+
+    
+}
+
+.navbarIconSize{
+    height:60px;
+    width:60px;
+    border-radius: 60px;
+}
+
+.listStyle{
+    list-style-type:none;
+   margin:0px;
+   padding:0px;
+   display: flex;
+
+   
+    font-weight: 600;
+}
+
+.unOrderdItem{
+   color: rgb(0, 3, 18);
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius:40px;
+    padding-right:20px;
+
+}
+
+
+.unOrderdItem:hover{
+   color: rgb(255, 255, 255);
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius:40px;
+
+
+}
+
+.navContainer{
+ padding:5px;
+  width: 100%;
+  background-color:rgb(170, 235, 255);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);    
+  border-radius: 4px;
+  margin-bottom:20px;    
+}
+
+.navbarSpacingContainer{
+  display:flex;
+  justify-content: space-between;
+}
+
+.navbarItem{
+  display: flex;
+  align-items: center;
+}
+
+.btnSignIn{
+  font-weight:bold;
+  cursor: pointer;
+  height:35px;
+  width:90px;
+  margin: 10px;
+    border: 1px solid black;
+  color: black;
+  background-color: white;
+    font-size: 13px;
+}
+  
+
+.btnSignIn:hover{
+border:1px solid rgb(153, 255, 0);
+  color: rgb(255, 102, 132);
+  background-image: linear-gradient(to right, rgb(117, 255, 43),rgb(185, 250, 154), rgb(226, 255, 212));;
+   
+}
+
+.btnSignOut:hover{
+  border:1px solid red;
+   color:rgb(150, 255, 150);;
+ background-image: linear-gradient(to right, rgb(255, 43, 43),rgb(255, 115, 145), rgb(255, 194, 195));
+}
+
+.btnSignOut{
+cursor: pointer;
+font-weight:bold;
+ height:35px;
+  width:90px;
+  margin: 10px;
+   border: 1px solid white;
+  color: white;
+  background-color: black;
+  font-size: 13px;
+   
+}
+
+@media (max-width:600px){
+  .btnSignOut{
+    display:none
+  }
+  .btnSignIn{
+    display: none;
+  }
+}
+
+.image-size{
+    border-radius: 60px;
+    height: 60px;
+    width: 60px;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-design{
+    
+   background-color: white;
+    display: flex;
+
+    border-style:1px solid black;
+}
+
+.card-details{
+    display: flex;
+    flex-direction: column;
+}
+
+.hospital-img-size{
+    width:100%;
+    height:60vh;
+
+}
